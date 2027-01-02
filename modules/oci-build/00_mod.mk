@@ -14,11 +14,11 @@
 
 # Use distroless as minimal base image to package the manager binary
 # To get latest SHA run "crane digest quay.io/jetstack/base-static:latest"
-base_image_static := quay.io/jetstack/base-static@sha256:dc719ea428e9b88843862bd8de896bbe974088bc838d000a33f091a835744c33
+base_image_static := quay.io/jetstack/base-static@sha256:5611ab03666fcc960af7d01a06880905315fc24ee9dd52185fcfc0785f11ce0f
 
 # Use custom apko-built image as minimal base image to package the manager binary
 # To get latest SHA run "crane digest quay.io/jetstack/base-static-csi:latest"
-base_image_csi-static := quay.io/jetstack/base-static-csi@sha256:fb1befbdfd5b66219eaa0ed7efe89fdde6ffb8530ad6d98195c426e489bb751a
+base_image_csi-static := quay.io/jetstack/base-static-csi@sha256:755c0c897f1eabb1aeff862e93c77f159c741ef75b8d65ea7cc305690ef26c33
 
 # Utility functions
 fatal_if_undefined = $(if $(findstring undefined,$(origin $1)),$(error $1 is not set))
